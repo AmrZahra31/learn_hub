@@ -2,7 +2,7 @@
 
 **LearnHub** is a centralized online learning platform designed to enhance the learning experience by bringing educational resources and interactive learning tools together in one place.
 
-The platform provides students with access to structured courses, video lessons, learning materials, interactive quizzes, and engagement features through a user-friendly and responsive interface.
+The platform provides students with access to structured courses, video lessons, learning materials, interactive quizzes, and student engagement features through a user-friendly and responsive interface.
 
 ## ✨ Features
 
@@ -11,7 +11,7 @@ The platform provides students with access to structured courses, video lessons,
 - **Learning Materials:** Access additional educational resources and course materials.
 - **Interactive Quizzes:** Test and evaluate knowledge through interactive quizzes.
 - **Student Engagement:** Explore leaderboards and track learning activities.
-- **Authentication Interfaces:** Dedicated registration, login, and password recovery pages.
+- **Authentication Interfaces:** Dedicated login, registration, and password recovery pages.
 - **Instructor Section:** Dedicated interfaces for instructors.
 - **Responsive Design:** Optimized layouts for different screen sizes.
 
@@ -22,9 +22,99 @@ The platform provides students with access to structured courses, video lessons,
 | Next.js | React framework and application routing |
 | React.js | Building reusable UI components |
 | TypeScript | Type safety and maintainable code |
-| Tailwind CSS | Responsive styling and UI development |
+| Tailwind CSS | Responsive styling |
 | HTML5 & CSS3 | Web structure and styling |
-| JavaScript (ES6+) | Application logic |
+| Docker | Containerization and deployment |
+| Node.js | JavaScript runtime |
+
+## 🐳 Docker Support
+
+LearnHub is containerized using Docker to provide a consistent and portable production environment.
+
+The project uses a **Multi-Stage Docker Build** to optimize the production image by separating dependency installation, application building, and runtime execution.
+
+### Docker Architecture
+
+The Dockerfile consists of three stages:
+
+| Stage | Responsibility |
+|---|---|
+| Dependencies | Install project dependencies using `npm ci`. |
+| Builder | Build the Next.js application using `npm run build`. |
+| Runner | Run the optimized production application using Next.js Standalone Output. |
+
+### Docker Features
+
+- Multi-stage builds for optimized production images.
+- Next.js Standalone Output to include only required runtime dependencies.
+- Non-root user execution for improved container security.
+- `.dockerignore` to exclude unnecessary files from the build context.
+- Production-ready Node.js runtime.
+
+### Running with Docker
+
+**Prerequisites:**
+- Docker Desktop installed and running.
+
+**1. Build the Docker Image**
+
+```bash
+docker build -t learnhub .
+```
+
+**2. Run the Container**
+
+```bash
+docker run -d -p 3000:3000 --name learnhub-container learnhub
+```
+
+**3. Access the Application**
+
+Open your browser and navigate to:
+
+```text
+http://localhost:3000
+```
+
+**4. View Container Logs**
+
+```bash
+docker logs learnhub-container
+```
+
+**5. Stop the Container**
+
+```bash
+docker stop learnhub-container
+```
+
+**6. Remove the Container**
+
+```bash
+docker rm learnhub-container
+```
+
+### Docker Configuration
+
+The project uses the following Docker-related files:
+
+```text
+my-app/
+├── Dockerfile
+├── .dockerignore
+├── next.config.ts
+└── package.json
+```
+
+Next.js is configured with:
+
+```typescript
+const nextConfig = {
+  output: "standalone",
+};
+```
+
+This generates an optimized standalone production build that can run independently using Node.js.
 
 ## ⚡ Performance Optimization
 
@@ -33,24 +123,33 @@ Performance was an important consideration during development.
 - Implemented dynamic imports to reduce unnecessary initial JavaScript loading.
 - Optimized video loading to improve page rendering performance.
 - Investigated oversized assets and unnecessary resource loading.
-- Improved page-loading experience through frontend performance analysis and optimization.
+- Improved page-loading experience through Lighthouse performance analysis.
 
-## 📸 Project Screenshots
+## 📂 Project Structure
 
-*Screenshots will be added soon.*
+```text
+my-app/
+├── app/
+│   ├── (client)/
+│   ├── about/
+│   ├── become-instructor/
+│   ├── contact/
+│   ├── instructor/
+│   ├── login/
+│   ├── register/
+│   └── page.tsx
+├── component/
+├── data/
+├── public/
+├── types/
+├── Dockerfile
+├── .dockerignore
+├── next.config.ts
+├── package.json
+└── README.md
+```
 
-## 🚀 Getting Started
-
-Follow these steps to run the project locally.
-
-### Prerequisites
-
-Make sure you have the following installed:
-
-- Node.js
-- npm
-
-### Installation
+## 🚀 Getting Started Without Docker
 
 **1. Clone the repository**
 
@@ -78,32 +177,8 @@ npm run dev
 
 **5. Open your browser**
 
-Visit:
-
 ```text
 http://localhost:3000
-```
-
-## 📂 Project Structure
-
-```text
-my-app/
-├── app/
-│   ├── (client)/
-│   ├── about/
-│   ├── become-instructor/
-│   ├── contact/
-│   ├── instructor/
-│   ├── login/
-│   ├── register/
-│   └── page.tsx
-├── component/
-├── data/
-├── public/
-├── types/
-├── next.config.ts
-├── package.json
-└── README.md
 ```
 
 ## 🎯 Project Goals
@@ -112,13 +187,14 @@ my-app/
 - Develop reusable and maintainable React components.
 - Apply modern Next.js development practices.
 - Improve frontend performance and user experience.
-- Practice building scalable and structured frontend applications.
+- Practice Docker containerization and production deployment.
+- Apply software engineering best practices.
 
 ## 👨‍💻 Author
 
 **Amr Zahra**
 
-Computer Science Graduate | Software Engineer
+Computer Science Graduate | Full Stack Developer
 
 - GitHub: [AmrZahra31](https://github.com/AmrZahra31)
 - LinkedIn: [Amr Zahra](https://www.linkedin.com/in/amr-zahra/)

@@ -1,0 +1,25 @@
+
+import CoursesPreviewPage from "@/component/Courses/CoursesPreviewPage";
+import {courseData} from "@/data";
+
+const categories = [
+  "All",
+  "Web Development",
+  "Programming",
+  "Design",
+  "Business",
+];
+
+const levels = [
+  "All Levels",
+  "Beginner",
+  "Intermediate",
+  "Advanced",
+];
+
+export default function CoursesPage() {
+
+   return (
+    <CoursesPreviewPage categories={categories} levels={levels} CourseData={courseData}/>
+   )
+}
