@@ -17,7 +17,7 @@ export default function vedioPlayer({videoRef,setIsPlaying,courseId,courseData}:
             onError={(e)=>console.error("Vedio loading error",e.currentTarget.error)}
             onPlay={() => setIsPlaying(true)}
             onPause={() => setIsPlaying(false)}
-            className="w-full aspect-video rounded-md"
+            className="w-full h-full rounded-md"
           >
             
             <source src={`/${courseData.find((obj)=> obj.course_Id == courseId)?.vedio_url}`} type="video/mp4" />

@@ -112,7 +112,7 @@ export default function HeroSection({CourseName,Course_Id,student_id}:Props) {
         className="md:col-span-2 sticky top-0 md:static z-20 bg-background"
       >
         <div
-          className="relative"
+          className="relative w-full aspect-video overflow-hidden"
           onMouseEnter={() => setShowControls(true)}
           onMouseLeave={() => setShowControls(false)}
           onTouchStart={handleTouch}
