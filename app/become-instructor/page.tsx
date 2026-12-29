@@ -23,6 +23,12 @@ const initialForm: ApplicationData = {
   portfolio: "",
 };
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Become Instructor",
+};
+
 export default function BecomeInstructorPage() {
   return (
     <BecomeInstructorDetailsPage initialFormData={initialForm}/>

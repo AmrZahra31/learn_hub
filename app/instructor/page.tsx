@@ -10,6 +10,12 @@ const specialties = [
   "Digital Marketing",
 ];
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "instructors",
+};
+
 export default function InstructorPage() {
   return(
     <InstructorDetailsPage specialties={specialties} instructors={instructors} />
