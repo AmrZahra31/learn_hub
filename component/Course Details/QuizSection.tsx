@@ -163,7 +163,7 @@ export default function QuizSection({ courseId, QuestionData, MinQuestions, OnCl
                     <div className="font-bold mb-4">
                     {Questions.length != 0 && <p className="mb-3">{numQues}.</p>}
                         {(() => {
-                            const ques = Questions?.find(q => q.questionId == numQues)
+                            const ques = Questions[numQues -1]
                             return ques?.question
                         })()
                         }
