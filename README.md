@@ -184,7 +184,7 @@ http://localhost:3000
 **live Demo:
 
 ```text
-(https://learn-hub-mauve-pi.vercel.app/)
+[Live Demo](https://learn-hub-mauve-pi.vercel.app/)
 ```
 ## 🎯 Project Goals
 
