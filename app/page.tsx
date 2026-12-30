@@ -37,7 +37,7 @@ export default function CoursePage() {
 
 
         {/* CTA */}
-        <CTA />
+        <CTA navlink="register" title="Ready to Start Learning?" description="Join thousands of learners and start building your future today." navLinkName="Join Us Now →"/>
 
         
 
