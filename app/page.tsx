@@ -3,6 +3,12 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { courseData } from "@/data";
 
+import { Metadata } from "next";
+
+export const metadata : Metadata={
+  title: "Home"
+}
+
 
 const categories = [
   { name: "Web Development", icon: "💻", courses: 120 },
