@@ -182,10 +182,8 @@ http://localhost:3000
 ```
 
 **live Demo:
-
-```text
 [Live Demo](https://learn-hub-mauve-pi.vercel.app/)
-```
+
 ## 🎯 Project Goals
 
 - Build a centralized digital learning experience.
