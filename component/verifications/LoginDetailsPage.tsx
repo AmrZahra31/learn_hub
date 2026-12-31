@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { ChangeEvent, SubmitEvent } from "react";
+import RightSection from "./RightSection";
+import LeftSection from "./LeftSection";
 
 interface LoginFormData {
   email: string;
@@ -43,49 +45,16 @@ export default function LoginDetailsPage() {
         {/* Left Section */}
         <div className="hidden flex-col justify-center bg-gradient-to-br from-blue-700 to-indigo-800 p-12 text-white md:flex">
 
-          <Link href="/" className="text-2xl font-bold">
-            EduPlatform
-          </Link>
-
-          <div className="my-auto">
-            <div className="text-7xl">🎓</div>
-
-            <h1 className="mt-8 text-4xl font-bold leading-tight">
-              Welcome Back!
-            </h1>
-
-            <p className="mt-5 leading-8 text-blue-100">
-              Continue your learning journey and discover
-              new opportunities to grow your skills.
-            </p>
-          </div>
-
-          <p className="text-sm text-blue-200">
-            Learn. Grow. Succeed.
-          </p>
+          <LeftSection title="EduPlatform" head="Welcome Back!" description="Continue your learning journey and discover
+              new opportunities to grow your skills."/>
         </div>
 
         {/* Right Section */}
         <div className="p-8 md:p-12">
 
-          <Link
-            href="/"
-            className="text-xl font-bold text-blue-600 md:hidden"
-          >
-            EduPlatform
-          </Link>
+          <RightSection title="EduPlatform" head="Login to Your Account" description="Welcome back! Please enter your details."/>
 
-          <div className="mt-8 md:mt-4">
-
-            <h2 className="text-3xl font-bold text-slate-900">
-              Login to Your Account
-            </h2>
-
-            <p className="mt-3 text-slate-500">
-              Welcome back! Please enter your details.
-            </p>
-
-          </div>
+          
 
           <form onSubmit={handleSubmit} className="mt-9 space-y-6">
 

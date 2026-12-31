@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { ChangeEvent, SubmitEvent } from "react";
+import LeftSection from "./LeftSection";
+import RightSection from "./RightSection";
 
 interface RegisterFormData {
   fullName: string;
@@ -54,49 +56,14 @@ export default function RegisterDetailsPage() {
         {/* Left Section */}
         <div className="hidden flex-col justify-center bg-gradient-to-br from-blue-700 to-indigo-800 p-12 text-white md:flex">
 
-          <Link href="/" className="text-2xl font-bold">
-            EduPlatform
-          </Link>
-
-          <div className="my-auto">
-            <div className="text-7xl">🚀</div>
-
-            <h1 className="mt-8 text-4xl font-bold leading-tight">
-              Start Your Learning Journey
-            </h1>
-
-            <p className="mt-5 leading-8 text-blue-100">
-              Create your account and get access to
-              high-quality courses taught by expert instructors.
-            </p>
-          </div>
-
-          <p className="text-sm text-blue-200">
-            Learn. Grow. Succeed.
-          </p>
+          <LeftSection title="EduPlatform" description="Create your account and get access to
+              high-quality courses taught by expert instructors." head="Start Your Learning Journey"/>
         </div>
 
         {/* Right Section */}
         <div className="p-8 md:p-12">
 
-          <Link
-            href="/"
-            className="text-xl font-bold text-blue-600 md:hidden"
-          >
-            EduPlatform
-          </Link>
-
-          <div className="mt-8 md:mt-4">
-
-            <h2 className="text-3xl font-bold text-slate-900">
-              Create an Account
-            </h2>
-
-            <p className="mt-3 text-slate-500">
-              Join our learning community today.
-            </p>
-
-          </div>
+          <RightSection title="EduPlatform" head="Create an Account" description="Join our learning community today."/>
 
           <form onSubmit={handleSubmit} className="mt-8 space-y-5">
 
