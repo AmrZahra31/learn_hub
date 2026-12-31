@@ -1,4 +1,4 @@
-import InstructorProfileDetPage from "@/component/Instructor/InstructorProfilePage"
+import InstructorProfileDetPage from "@/component/InstructorProfileDet/InstructorProfilePage"
 
 import { instructors } from "@/data"
 import { Suspense } from "react"

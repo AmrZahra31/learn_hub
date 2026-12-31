@@ -1,5 +1,5 @@
 
-import BecomeInstructorDetailsPage from "@/component/Instructor/become-InstructorPage";
+import BecomeInstructorDetailsPage from "@/component/becomeInstractor/become-InstructorPage";
 
 interface ApplicationData {
   fullName: string;

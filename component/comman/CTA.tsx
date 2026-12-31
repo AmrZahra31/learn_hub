@@ -8,8 +8,7 @@ type Props={
 }
 export default function CTA({title,description,navLinkName,navlink}:Props){
     return(
-        <section className="mx-8 mb-20 rounded-3xl bg-indigo-600 px-8 py-16 text-center text-white md:mx-auto md:max-w-7xl">
-
+        <>
           <h2 className="text-3xl font-bold md:text-4xl">
             {title}
           </h2>
@@ -24,8 +23,10 @@ export default function CTA({title,description,navLinkName,navlink}:Props){
           >
             {navLinkName}
           </Link>
+        </>
+          
 
-        </section>
+        
 
     )
 }

@@ -1,5 +1,4 @@
 
-import Link from "next/link";
 
 const features = [
   {
@@ -51,8 +50,12 @@ export default function AboutPage() {
       {/* Features */}
       <FeaturesSection features={features}/>
       {/* CTA */}
+      <section className="mx-8 mb-20 rounded-3xl bg-indigo-600 px-8 py-16 text-center text-white md:mx-auto md:max-w-7xl">
+
       <CTA title="Ready to Start Learning?" navLinkName="Browse Courses" navlink="courses" description="Discover courses that match your interests
             and start building your future today."/>
+
+      </section>
 
        
 

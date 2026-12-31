@@ -3,10 +3,11 @@
 import { useMemo, useState } from "react";
 import { CourseType } from "@/types";
 import HerroSection from "./HeroSection";
-import Heading from "./Heading";
+import Heading from "../comman/Heading";
 import Sidebar from "./Sidebar";
 import CourseCard from "./CourseCard";
-import NotFoundedCourse from "./NotFoundCourse";
+import SortCourses from "./SortCourses";
+import NotFoundedSearch from "../comman/NotFoundedSearch";
 
 
 type Props = {
@@ -61,7 +62,13 @@ export default function CoursesPreviewPage({categories, levels, CourseData}:Prop
       <section className="mx-auto max-w-7xl px-6 py-16">
 
         {/* Heading */}
-        <Heading sortBy={sortBy} setSortBy={setSortBy}/>
+        <div className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-center">
+          <>
+          <Heading title="OUR COURSES" head="Explore All Courses" description="Find the perfect course for your learning journey."/>
+          <SortCourses sortBy={sortBy} setSortBy={setSortBy}/>
+          </>
+          
+        </div>
 
         <div className="grid gap-10 lg:grid-cols-4">
 
@@ -93,7 +100,7 @@ export default function CoursesPreviewPage({categories, levels, CourseData}:Prop
 
             ) : (
 
-              <NotFoundedCourse setSearch={setSearch} setSelectedCategory={setSelectedCategory} setSelectedLevel={setSelectedLevel}/>
+              <NotFoundedSearch title="No Courses Found" head="Try changing your search or filters." setSearch={setSearch} setSelectedCategory={setSelectedCategory} setSelectedLevel={setSelectedLevel}/>
             )}
 
           </div>
