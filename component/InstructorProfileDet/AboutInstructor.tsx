@@ -48,7 +48,9 @@ export default function AboutInstructor({instructor}:Props){
                       key={course.course_Id}
                       className="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-lg transition"
                     >
-                      <Image
+                      {course.image.includes("http")?
+                      (
+                        <Image
                         loading="lazy"
                         width={44}
                         height={44}
@@ -56,6 +58,12 @@ export default function AboutInstructor({instructor}:Props){
                         alt={course.course_Name}
                         className="w-full h-44 object-cover"
                       />
+                      ):(
+                        <div className="flex h-22 items-center justify-center bg-gray-500"> 
+                          {course.image}
+                        </div>
+                      )}
+                      
 
                       <div className="p-5">
                         <span className="text-sm text-blue-600 font-semibold">
