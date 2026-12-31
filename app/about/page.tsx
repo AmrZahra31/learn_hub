@@ -43,7 +43,7 @@ export default function AboutPage() {
     <main className="min-h-screen bg-slate-50">
 
       {/* Hero */}
-      <section className="bg-gradient-to-r from-blue-700 to-indigo-700 text-white">
+      <section className="bg-gradient-to-r from-blue-700 to-indigo-700 text-white py-10">
       <div className="max-w-5xl mx-auto px-6 py-16 text-center">
           <HerroSection title="About Our Platform" description="We believe that education should be accessible to everyone.
             Our platform connects learners with expert instructors
