@@ -55,7 +55,6 @@ export default function LoginDetailsPage() {
           <RightSection title="EduPlatform" head="Login to Your Account" description="Welcome back! Please enter your details."/>
 
           
-
           <form onSubmit={handleSubmit} className="mt-9 space-y-6">
 
             {/* Email */}
