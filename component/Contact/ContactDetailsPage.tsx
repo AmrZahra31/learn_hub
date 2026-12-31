@@ -39,8 +39,12 @@ export default function ContactDetailsPage() {
     <main className="min-h-screen bg-slate-50">
 
       {/* Hero */}
-      <HerroSection title="Get In Touch" description="Have a question, suggestion, or need help?
+      <section className="bg-gradient-to-r from-blue-700 to-indigo-700 text-white">
+      <div className="max-w-5xl mx-auto px-6 py-16 text-center">
+        <HerroSection title="Get In Touch" description="Have a question, suggestion, or need help?
           Our team is ready to assist you." head="We'd Love to Hear From You"/>
+        </div>
+      </section>
 
       {/* Contact Content */}
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-20 lg:grid-cols-5">

@@ -79,8 +79,12 @@ export default function BecomeInstructorDetailsPage({initialFormData}:Props) {
     <main className="min-h-screen bg-slate-50">
 
       {/* Hero */}
-      <HerroSection title="Share Your Knowledge" head="Become an Instructor" description="Inspire students, share your experience, and turn your knowledge
+      <section className="bg-gradient-to-r from-blue-700 to-indigo-700 text-white">
+      <div className="max-w-5xl mx-auto px-6 py-16 text-center">
+        <HerroSection title="Share Your Knowledge" head="Become an Instructor" description="Inspire students, share your experience, and turn your knowledge
             into something valuable. Join our community of instructors."/>
+      </div>
+      </section>
 
       {/* Benefits */}
       <Benefits />

@@ -1,18 +1,8 @@
 
 import BecomeInstructorDetailsPage from "@/component/becomeInstractor/become-InstructorPage";
+import { ApplicationType } from "@/types";
 
-interface ApplicationData {
-  fullName: string;
-  email: string;
-  phone: string;
-  specialty: string;
-  experience: string;
-  bio: string;
-  linkedin: string;
-  portfolio: string;
-}
-
-const initialForm: ApplicationData = {
+const initialForm: ApplicationType = {
   fullName: "",
   email: "",
   phone: "",
