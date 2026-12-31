@@ -48,7 +48,7 @@ export default function AboutInstructor({instructor}:Props){
                       key={course.course_Id}
                       className="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-lg transition"
                     >
-                      {course.image.includes("http")?
+                      {course.image.startsWith("http")?
                       (
                         <Image
                         loading="lazy"

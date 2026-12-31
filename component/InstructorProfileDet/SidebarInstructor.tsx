@@ -22,7 +22,7 @@ export default function SidebarInstructor({instructor}:Props){
                 <div className="flex justify-between">
                   <span className="text-slate-500">Courses</span>
                   <span className="font-semibold text-slate-800">
-                    {instructor.courses}
+                    {instructor.coursesList.length}
                   </span>
                 </div>
 
