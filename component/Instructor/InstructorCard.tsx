@@ -74,7 +74,7 @@ export default function InstructorCard({instructor}:Props){
 
                     <div className="border-l border-slate-100 text-center">
                       <p className="text-xl font-bold text-slate-900">
-                        {instructor.courses}
+                        {instructor.coursesList.length}
                       </p>
                       <p className="mt-1 text-xs text-slate-400">
                         Courses
