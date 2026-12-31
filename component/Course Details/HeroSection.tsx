@@ -150,6 +150,7 @@ export default function HeroSection({CourseName,Course_Id,student_id}:Props) {
 
 
       {isOpenQuestion && (
+        <Suspense fallback={<p>Loading Quiz...</p>}>
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50" onClick={()=>setIsOpenQuestion(false)}>
 
           <div className="relative  min-w-[350px] rounded-lg bg-white p-5 shadow-xl"  onClick={(e)=>e.stopPropagation()}>
@@ -163,10 +164,12 @@ export default function HeroSection({CourseName,Course_Id,student_id}:Props) {
           </div>
           
         </div>
+        </Suspense>
         
       )}
 
       {isOpenLeaderboared && (
+        <Suspense fallback={<p>Loading Quiz...</p>}>
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50" onClick={()=>setIsOpenLeaderboard(false)}>
 
           <div className="relative max-w-[350px] bg-white shadow-xl p-5" onClick={(e)=>e.stopPropagation()}>
@@ -179,12 +182,15 @@ export default function HeroSection({CourseName,Course_Id,student_id}:Props) {
 
            </div>
         </div>
+        </Suspense>
         )}
 
         {isOpenQuiz && (
+          <Suspense fallback={<p>Loading Quiz...</p>}>
           <div className="flex items-center justify-center fixed inset-0 z-50 bg-black/50">
             <QuizSection QuestionData={QuestionData} courseId={Course_Id} MinQuestions={parseInt(Quiz?.duration??"0")} OnCloseQuiz={() => setOpenQuiz(false)}/>
           </div>
+          </Suspense>
         )
 
         }
