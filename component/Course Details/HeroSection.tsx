@@ -188,7 +188,9 @@ export default function HeroSection({CourseName,Course_Id,student_id}:Props) {
         {isOpenQuiz && (
           <Suspense fallback={<p>Loading Quiz...</p>}>
           <div className="flex items-center justify-center fixed inset-0 z-50 bg-black/50">
+            
             <QuizSection QuestionData={QuestionData} courseId={Course_Id} MinQuestions={parseInt(Quiz?.duration??"0")} OnCloseQuiz={() => setOpenQuiz(false)}/>
+           
           </div>
           </Suspense>
         )
