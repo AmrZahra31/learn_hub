@@ -9,5 +9,6 @@ import LeaderboardType from "./LeaderboardType";
 import CourseType from "./CourseType";
 import QuestionType from "./QuestionType";
 import InstructorType from "./InstructorType";
+import ApplicationType from "./ApplicationType";
 
-export type { VideoLesson, QuizLesson, BaseLesson, Weeks, Lesson, CommentType, MaterialType, LeaderboardType, CourseType, QuestionType, InstructorType };
+export type { VideoLesson, QuizLesson, BaseLesson, Weeks, Lesson, CommentType, MaterialType, LeaderboardType, CourseType, QuestionType, InstructorType,ApplicationType };

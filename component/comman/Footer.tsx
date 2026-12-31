@@ -4,7 +4,7 @@ export default function Footer() {
     return (
         <footer className="border-t border-slate-200 bg-white px-8 py-10">
 
-            <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 md:flex-row">
+            <div className="flex max-w-7xl flex-col justify-between gap-5 md:flex-row">
 
                 <h2 className="text-2xl font-bold text-indigo-600">
                     LearnHub.

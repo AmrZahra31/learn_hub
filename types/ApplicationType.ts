@@ -1,4 +1,4 @@
-export default interface ApplicationData {
+export default interface ApplicationType {
     fullName: string;
     email: string;
     phone: string;
@@ -8,3 +8,5 @@ export default interface ApplicationData {
     linkedin: string;
     portfolio: string;
   }
+
+  

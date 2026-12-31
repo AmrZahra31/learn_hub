@@ -32,7 +32,7 @@ import type { Metadata } from "next";
 import HerroSection from "@/component/about/HerroSection";
 import MissionSection from "@/component/about/MissionSection";
 import FeaturesSection from "@/component/about/FeaturesSection";
-import CTA from "@/component/Home/CTA";
+import CTA from "@/component/comman/CTA";
 
 export const metadata: Metadata = {
   title: "ِAbout Us",

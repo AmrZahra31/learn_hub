@@ -5,7 +5,7 @@ import HerroSection from "@/component/Home/HerroSection";
 import CategoriesSection from "@/component/Home/Categories";
 import FeaturedCourses from "@/component/Home/FeaturedCourses";
 import WhyChooseUsSection from "@/component/Home/WhyChooseUs";
-import CTA from "@/component/Home/CTA";
+import CTA from "@/component/comman/CTA";
 
 export const metadata : Metadata={
   title: "Home"
