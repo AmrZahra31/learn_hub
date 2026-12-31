@@ -14,6 +14,7 @@ import {CourseType,Weeks}from "@/types";
     color: "bg-blue-100",
     vedio_url:"\watermarked_preview.mp4",
     duration: "32 Hours",
+    courseLink: "/courses/details/1",
     weeks:[
       {
         _id: 1,
@@ -213,6 +214,7 @@ import {CourseType,Weeks}from "@/types";
     color: "bg-yellow-100",
     vedio_url:"\intro_Python.mp4",
     duration: "58 Hours",
+    courseLink: "/courses/details/2",
     weeks: [
       {
         _id: 1,
@@ -411,6 +413,7 @@ import {CourseType,Weeks}from "@/types";
       color: "bg-purple-100",
       vedio_url:"\intro_UI.mp4",
       duration: "21 Hours",
+      courseLink: "/courses/details/3",
       weeks: [
         {
           _id: 1,
