@@ -154,7 +154,7 @@ export default function HeroSection({CourseName,Course_Id,student_id}:Props) {
 
           <div className="relative  min-w-[350px] rounded-lg bg-white p-5 shadow-xl"  onClick={(e)=>e.stopPropagation()}>
 
-            <button aria-label="exit from Question" onClick={()=> setIsOpenQuestion(false)} className="absolute top-3 right-3 text-xl text-gray-500 hover:text-black">
+            <button type="button" aria-label="exit from Question" onClick={()=> setIsOpenQuestion(false)} className="absolute top-3 right-3 text-xl text-gray-500 hover:text-black">
              ✕
             </button>
 
@@ -171,7 +171,7 @@ export default function HeroSection({CourseName,Course_Id,student_id}:Props) {
 
           <div className="relative max-w-[350px] bg-white shadow-xl p-5" onClick={(e)=>e.stopPropagation()}>
 
-            <button aria-label="exit from Leaderboard" className="absolute top-1 right-3 text-gray-500 hover:text-black cursor-pointer" onClick={()=>setIsOpenLeaderboard(false)}>
+            <button type="button" aria-label="exit from Leaderboard" className="absolute top-1 right-3 text-gray-500 hover:text-black cursor-pointer" onClick={()=>setIsOpenLeaderboard(false)}>
              ✕
             </button>
           
