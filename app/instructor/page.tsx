@@ -1,14 +1,6 @@
 import InstructorDetailsPage from "@/component/Instructor/InstructorDetailsPage"
 import {instructors} from "@/data"
-
-const specialties = [
-  "All",
-  "Web Development",
-  "Programming",
-  "UI/UX Design",
-  "Business",
-  "Digital Marketing",
-];
+import {categories} from "@/data";
 
 import type { Metadata } from "next";
 
@@ -18,6 +10,6 @@ export const metadata: Metadata = {
 
 export default function InstructorPage() {
   return(
-    <InstructorDetailsPage specialties={specialties} instructors={instructors} />
+    <InstructorDetailsPage specialties={categories} instructors={instructors} />
   )
 }

@@ -9,14 +9,6 @@ import InstructorCard from "./InstructorCard";
 import NotFoundedSearch from "../comman/NotFoundedSearch";
 import CTA from "../comman/CTA";
 
-const specialties = [
-  "All",
-  "Web Development",
-  "Programming",
-  "UI/UX Design",
-  "Business",
-  "Digital Marketing",
-];
 
 type Props = {
     specialties: string[];

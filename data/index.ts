@@ -5,5 +5,8 @@ import LeaderboardData from "./LeaderboardData";
 import QuestionData from "./QuestionData";
 import instructors from "./InstructorData";
 import categoriesData from "./CategoriesData";
+import categories from "./categories"
+import levels from "./levels";
+import features from "./features";
 
-export {courseData, CommentData, MaterialsData, LeaderboardData, QuestionData, instructors, categoriesData};
+export {courseData, CommentData, MaterialsData, LeaderboardData, QuestionData, instructors, categoriesData,categories,levels,features};
