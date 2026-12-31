@@ -6,7 +6,7 @@ import {CourseType,Weeks}from "@/types";
     course_Id: 1,
     course_Name:"Starting SEO as your Home",
     instructor: "Edward Norton",
-    category: "Development",
+    category: "Web Development",
     price: 49.99,
     rating: 4.9,
     students: "2.5k",
