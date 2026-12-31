@@ -12,5 +12,6 @@ export default interface CourseType{
     color?: string,
     vedio_url?:string,
     duration?: string,
+    courseLink: string
     weeks?: Weeks[]
 }

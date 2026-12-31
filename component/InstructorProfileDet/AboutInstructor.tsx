@@ -77,7 +77,7 @@ export default function AboutInstructor({instructor}:Props){
                           </span>
 
                           <Link
-                            href={`/courses/details/${course.course_Id}`}
+                            href={course.courseLink}
                             className="text-sm font-semibold text-blue-600 hover:text-blue-800"
                           >
                             View Course →

@@ -3,14 +3,14 @@ import { InstructorType } from "@/types";
 const instructors: InstructorType[] = [
   {
     id: 1,
-    name: "Ahmed Mohamed",
+    name: "Edward Norton",
     specialty: "Web Development",
     experience: "8 Years Experience",
     rating: 4.9,
     students: 12500,
     courses: 8,
     image: "https://i.pravatar.cc/300?img=12",
-    email: "ahmed@example.com",
+    email: "Edward@example.com",
     location: "Cairo, Egypt",
     description:
       "Experienced web development instructor passionate about helping students become professional developers. I focus on practical projects and real-world development skills.",
@@ -18,22 +18,15 @@ const instructors: InstructorType[] = [
     coursesList: [
       {
         course_Id: 1,
-        course_Name: "Complete React Development",
+        course_Name: "Starting SEO as your Home",
         category: "Web Development",
         students: "3200",
         rating: 4.9,
         price: 750,
         image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+        courseLink:"/courses/details/1"
       },
-      {
-        course_Id: 2,
-        course_Name: "Modern JavaScript",
-        category: "Programming",
-        students: "2100",
-        rating: 4.8,
-        price: 500,
-        image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
-      },
+      
     ],
   },
   {
@@ -49,14 +42,25 @@ const instructors: InstructorType[] = [
     location: "Alexandria, Egypt",
     description:
       "UI/UX designer and instructor focused on creating user-friendly digital experiences.",
-    skills: ["Figma", "UI Design", "UX Research", "Prototyping"],
-    coursesList: [],
+    skills: ["Figma", "UI Design", "UX Research", "Prototyping","Python","Data Science"],
+    coursesList: [
+      {
+        course_Id: 3,
+        course_Name: "Mastering UI/UX Design",
+        category: "Design",
+        students: "3200",
+        rating: 4.9,
+        price: 750,
+        image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+        courseLink: "/courses/details/3"
+      },
+    ],
   },
   
   {
     id: 3,
-    name: "Omar Ali",
-    specialty: "Programming",
+    name: "Omar Hassan",
+    specialty: "Data Science",
     experience: "10 Years Experience",
     rating: 4.9,
     students: 4500,
@@ -64,9 +68,20 @@ const instructors: InstructorType[] = [
     image: "👨‍🏫",
     description:
       "Software engineer specializing in programming fundamentals and problem solving.",
-      skills: ["React", "Next.js", "JavaScript", "TypeScript", "Node.js"],
-      coursesList: [],
-      email:"omar_ali@example.com"
+      skills: ["React", "Next.js", "JavaScript", "TypeScript", "Node.js","Python"],
+      coursesList: [
+        {
+          course_Id: 2,
+          course_Name: "Python for Data Science",
+          category: "Data Science",
+          students: "3200",
+          rating: 4.9,
+          price: 750,
+          image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+          courseLink: "/courses/details/2"
+        },
+      ],
+      email:"Hassan@example.com"
   },
   {
     id: 4,
