@@ -92,7 +92,7 @@ export default function CoursesPreviewPage({categories, levels, CourseData}:Prop
 
                 {filteredCourses.map((course) => (
 
-                  <CourseCard course={course}/>
+                  <CourseCard key={course.course_Id} course={course}/>
 
                 ))}
 

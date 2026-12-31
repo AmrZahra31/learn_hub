@@ -65,7 +65,7 @@ export default function InstructorCard({instructor}:Props){
 
                     <div className="text-center">
                       <p className="text-xl font-bold text-slate-900">
-                        {instructor.students.toLocaleString()}
+                        {instructor.students.toLocaleString("en-US")}
                       </p>
                       <p className="mt-1 text-xs text-slate-400">
                         Students

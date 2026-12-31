@@ -76,7 +76,7 @@ export default function AboutInstructor({instructor}:Props){
 
                         <div className="flex justify-between text-sm text-slate-500 mt-4">
                           <span>⭐ {course.rating}</span>
-                          <span>{course.students.toLocaleString()} Students</span>
+                          <span>{course.students} Students</span>
                         </div>
 
                         <div className="flex justify-between items-center mt-5">

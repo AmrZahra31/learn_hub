@@ -75,7 +75,7 @@ export default function InstructorDetailsPage({specialties,instructors}:Props) {
 
             {filteredInstructors.map((instructor) => (
 
-              <InstructorCard instructor={instructor}/>
+              <InstructorCard key={instructor.id} instructor={instructor}/>
 
             ))}
 

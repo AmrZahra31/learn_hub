@@ -16,14 +16,22 @@ export default function HerroSection({instructor}:Props){
           </Link>
 
           <div className="mt-10 flex flex-col md:flex-row items-center md:items-start gap-8">
-            <Image
+            {
+              instructor.image.startsWith("http")?<Image
               src={instructor.image}
               alt={instructor.name}
               loading="lazy"
               width={36}
               height={36}
               className="w-36 h-36 rounded-2xl object-cover border-4 border-white/30 shadow-xl"
-            />
+            />:(
+              <div className="flex items-center object-cover h-36 w-36 text-8xl  rounded-2xl border-4 border-white/30  shadow-xl">
+                {instructor.image}
+              </div>
+              
+            )
+            }
+            
 
             <div className="text-center md:text-left flex-1">
               <span className="inline-block bg-white/20 px-4 py-1 rounded-full text-sm mb-4">
