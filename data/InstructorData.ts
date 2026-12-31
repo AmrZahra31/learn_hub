@@ -8,7 +8,6 @@ const instructors: InstructorType[] = [
     experience: "8 Years Experience",
     rating: 4.9,
     students: 12500,
-    courses: 8,
     image: "https://i.pravatar.cc/300?img=12",
     email: "Edward@example.com",
     location: "Cairo, Egypt",
@@ -36,7 +35,6 @@ const instructors: InstructorType[] = [
     experience: "6 Years Experience",
     rating: 4.8,
     students: 8500,
-    courses: 5,
     image: "https://i.pravatar.cc/300?img=47",
     email: "sara@example.com",
     location: "Alexandria, Egypt",
@@ -64,7 +62,6 @@ const instructors: InstructorType[] = [
     experience: "10 Years Experience",
     rating: 4.9,
     students: 4500,
-    courses: 15,
     image: "👨‍🏫",
     description:
       "Software engineer specializing in programming fundamentals and problem solving.",
@@ -90,7 +87,6 @@ const instructors: InstructorType[] = [
     experience: "7 Years Experience",
     rating: 4.7,
     students: 1800,
-    courses: 9,
     image: "👩‍💼",
     description:
       "Business consultant helping students understand entrepreneurship and marketing.",
@@ -105,7 +101,6 @@ const instructors: InstructorType[] = [
     experience: "5 Years Experience",
     rating: 4.8,
     students: 2600,
-    courses: 7,
     image: "👨‍💻",
     description:
       "Backend developer teaching databases, APIs, and software architecture.",
@@ -120,7 +115,6 @@ const instructors: InstructorType[] = [
     experience: "4 Years Experience",
     rating: 4.6,
     students: 1500,
-    courses: 6,
     image: "👩‍💻",
     description:
       "Digital marketing specialist focused on SEO, social media, and growth strategies.",

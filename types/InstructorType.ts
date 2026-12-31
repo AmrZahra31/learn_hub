@@ -6,7 +6,6 @@ export default interface InstructorType {
   experience: string;
   rating: number;
   students: number;
-  courses: number;
   image: string;
   email: string;
   location?: string;
