@@ -37,7 +37,10 @@ export default function CoursePage() {
 
 
         {/* CTA */}
-        <CTA navlink="register" title="Ready to Start Learning?" description="Join thousands of learners and start building your future today." navLinkName="Join Us Now →"/>
+        <section className="mx-8 mb-20 rounded-3xl bg-indigo-600 px-8 py-16 text-center text-white md:mx-auto md:max-w-7xl">
+
+          <CTA navlink="register" title="Ready to Start Learning?" description="Join thousands of learners and start building your future today." navLinkName="Join Us Now →"/>
+        </section>
 
         
 
