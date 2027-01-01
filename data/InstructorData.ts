@@ -21,7 +21,7 @@ const instructors: InstructorType[] = [
         category: "Web Development",
         students: "3200",
         rating: 4.9,
-        price: 750,
+        price: 0,
         image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
         courseLink:"/courses/details/1"
       },
@@ -48,7 +48,7 @@ const instructors: InstructorType[] = [
         category: "Design",
         students: "3200",
         rating: 4.9,
-        price: 750,
+        price: 0,
         image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
         courseLink: "/courses/details/3"
       },
@@ -73,7 +73,7 @@ const instructors: InstructorType[] = [
           category: "Data Science",
           students: "3200",
           rating: 4.9,
-          price: 750,
+          price: 0,
           image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
           courseLink: "/courses/details/2"
         },
