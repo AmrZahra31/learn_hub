@@ -24,7 +24,7 @@ export default function Header2({ text }: Props) {
             const isLeast = index == paths.length-1
    
            return (
-             <div key={href} className="flex items-center gap-3 text-gray-500 hover:text-black text-gray-500 transition-none md:transition-all md:duration-300">
+             <div key={href} className="flex items-center gap-3 text-gray-500 hover:text-black transition-none md:transition-all md:duration-300">
    
               
                {!isLeast ? (
@@ -33,7 +33,7 @@ export default function Header2({ text }: Props) {
                   <Link href={href}>{path.charAt(0).toUpperCase() + path.slice(1)}</Link>
                 </>
                 
-               ):<div className="flex items-center gap-3 text-black transation-none">
+               ):<div className="flex items-center gap-3 text-black transition-none">
                <img src="/arrow.svg" alt="arrow" className="h-4 w-4" loading="lazy" />
                <Link href={href}>{path == "details"? "Course " +path.charAt(0).toUpperCase() + path.slice(1) : path.charAt(0).toUpperCase() + path.slice(1)}</Link>
              </div>}
