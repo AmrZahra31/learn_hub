@@ -15,16 +15,8 @@ export const metadata: Metadata = {
 export default function CoursePage() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
-      <div className="pl-3">
-        <Suspense fallback={<div>loading</div>}>
-          <Header2 text="" />
-        </Suspense>
-      </div>
-
 
       <section className="min-h-screen bg-slate-50 text-slate-900">
-
-
 
         {/* Hero Section */}
         <HerroSection />
@@ -46,8 +38,6 @@ export default function CoursePage() {
 
           <CTA navlink="register" title="Ready to Start Learning?" description="Join thousands of learners and start building your future today." navLinkName="Join Us Now →" />
         </section>
-
-
 
       </section>
     </main>

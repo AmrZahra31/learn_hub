@@ -15,7 +15,9 @@ export default function Header2({ text }: Props) {
     <header className="bg-gray-50">
       <nav className="container mx-auto flex flex-col gap-3 py-3 px-2 md:px-4 lg:px-0">
       <div className="flex gap-2 items-center">
-        
+        <Link href="/" className={`hover:text-black transition-none md:transition-all md:duration-300 ${pathname === "/" ? "text-black" : "text-gray-500"}`}>
+          Home
+        </Link>
 
         {paths.map((path,index)=>{
            const href = "/" + paths.slice(0, index + 1).join("/");
