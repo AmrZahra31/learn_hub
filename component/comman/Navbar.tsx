@@ -4,7 +4,12 @@ import { usePathname } from "next/navigation"
 
 export default function Navbar() {
     const pathname = usePathname();
-    const paths = pathname.split('/').filter((path)=>isNaN(Number(path)))
+    const navLinks = [
+        { name: "Home", href: "/" },
+        { name: "Courses", href: "/courses" },
+        { name: "Instructors", href: "/instructor" },
+        { name: "About", href: "/about" },
+    ]
     return (
 
         <nav className="flex items-center justify-between px-8 py-5 bg-white border-b border-slate-100">
@@ -14,10 +19,15 @@ export default function Navbar() {
             </h1>
 
             <div className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-                <Link href="/" className={`hover:text-indigo-600 ${paths[paths.length-1]?.toLowerCase()==="home" || paths.length===0 ? "text-indigo-600" : ""}`}>Home</Link>
-                <Link href="/courses" className={`hover:text-indigo-600 ${paths[paths.length-1]?.toLowerCase()==="courses" ? "text-indigo-600" : ""}`}>Courses</Link>
-                <Link href="/instructor" className={`hover:text-indigo-600 ${paths[paths.length-1]?.toLowerCase()==="instructor" ? "text-indigo-600" : ""}`}>Instructors</Link>
-                <Link href="/about" className={`hover:text-indigo-600 ${paths[paths.length-1]?.toLowerCase()==="about" ? "text-indigo-600" : ""}`}>About</Link>
+                {navLinks?.map((link)=>{
+                    const isActive = pathname === "/"?
+                    pathname === link.href
+                    :((pathname === link.href || pathname.startsWith(`${link.href}/`)) && pathname !== "/");
+                    return(
+                        <Link key={link.href} href={link.href} className={`hover:text-indigo-600 ${isActive ? "text-indigo-600" : ""}`}>{link.name}</Link>
+                    )
+                })}
+                
             </div>
 
             <div className="flex items-center gap-4">
