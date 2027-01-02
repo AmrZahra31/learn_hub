@@ -22,7 +22,7 @@ export default function Navbar() {
                 {navLinks?.map((link)=>{
                     const isActive = pathname === "/"?
                     pathname === link.href
-                    :((pathname === link.href || pathname.startsWith(`${link.href}/`)) && pathname !== "/");
+                    :(pathname === link.href || pathname.startsWith(`${link.href}/`));
                     return(
                         <Link key={link.href} href={link.href} className={`hover:text-indigo-600 ${isActive ? "text-indigo-600" : ""}`}>{link.name}</Link>
                     )
