@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Footer from "@/component/comman/Footer";
 import Navbar from "@/component/comman/Navbar";
+import { Suspense } from "react";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,14 +36,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        {/* Navbar */}
-        <Navbar />
-        
+        <Suspense fallback={<div>loading...</div>}>
+          {/* Navbar */}
+          <Navbar />
+        </Suspense>
+
+
         {children}
 
         {/* Footer */}
         <Footer />
-        </body>
+      </body>
     </html>
   );
 }
