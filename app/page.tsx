@@ -7,19 +7,24 @@ import FeaturedCourses from "@/component/Home/FeaturedCourses";
 import WhyChooseUsSection from "@/component/Home/WhyChooseUs";
 import CTA from "@/component/comman/CTA";
 
-export const metadata : Metadata={
+export const metadata: Metadata = {
   title: "Home"
 }
 
 
 export default function CoursePage() {
   return (
-    <div>
-      <Suspense fallback={<div>loading</div>}>
-        <Header2 text="" />
-      </Suspense>
-      
-      <main className="min-h-screen bg-slate-50 text-slate-900">
+    <main className="min-h-screen bg-slate-50 text-slate-900">
+      <div className="pl-3">
+        <Suspense fallback={<div>loading</div>}>
+          <Header2 text="" />
+        </Suspense>
+      </div>
+
+
+      <section className="min-h-screen bg-slate-50 text-slate-900">
+
+
 
         {/* Hero Section */}
         <HerroSection />
@@ -39,12 +44,12 @@ export default function CoursePage() {
         {/* CTA */}
         <section className="mx-8 mb-20 rounded-3xl bg-indigo-600 px-8 py-16 text-center text-white md:mx-auto md:max-w-7xl">
 
-          <CTA navlink="register" title="Ready to Start Learning?" description="Join thousands of learners and start building your future today." navLinkName="Join Us Now →"/>
+          <CTA navlink="register" title="Ready to Start Learning?" description="Join thousands of learners and start building your future today." navLinkName="Join Us Now →" />
         </section>
 
-        
 
-      </main>
-    </div>
+
+      </section>
+    </main>
   )
 }
